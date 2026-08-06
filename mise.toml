@@ -1,6 +1,6 @@
 [tools]
 android-sdk = "22.0"
-flutter     = "3.27.1"
+flutter     = "3.44.8"
 java        = "temurin-21.0.5+11.0.LTS"
 
 [hooks]
