@@ -44,7 +44,15 @@ samples, guidance on mobile development, and a full API reference.
   - [✓] Xcode ... (only when build ios)
   - [✓] Network resources (important)
 9. Re-run build: `./scripts/build-android.sh`
-10. Expected output at `./build`
+10. Expected output at `./target`
+
+### Keystore for android
+
+When you set up this repository on new machine, you might got Error: `Keystore file not set for signing config release`.
+
+1. Download `android-upload.jks` from 1Password to `./android` path
+2. Copy `./android/key-example.properties` to `./android/key.properties`
+3. Enter **storePassword** and **keyPassword** from 1Password
 
 ### Upgrade
 
