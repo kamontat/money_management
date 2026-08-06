@@ -23,7 +23,11 @@ samples, guidance on mobile development, and a full API reference.
 
 1. You might need to trust mise config: `mise trust`
 2. Install all tools using mise: `mise install`
-3. Install Android SDK Tools:
+3. Upgrade flutter to latest version: `mise upgrade --bump flutter@latest`
+4. Analyze flutter project: `flutter analyze --suggestions`
+5. Fix as analyze suggests
+6. Build application: `./scripts/build-android.sh`
+7. Install dependencies as error suggests
   - Install platform-tools: `android sdk install platform-tools`
   - List platforms: `android sdk list --all 'platforms/android-*'`
   - Install platforms: `android sdk install platforms/android-<version>`
@@ -33,16 +37,15 @@ samples, guidance on mobile development, and a full API reference.
   - Install cmake: `android sdk install cmake/<version>`
   - List ndk: `android sdk list --all 'ndk/*'`
   - Install ndk: `android sdk install ndk/<version>`
-4. Verify the result: `android sdk list`, output should contains following
-  - `platforms/android-*`
-  - `build-tools/*`
-  - `cmake/*`
-  - `ndk/*`
-  - `cmd-tools/*`
-5. Agree Android license: `flutter doctor --android-licenses`
-6. Verify the flutter: `flutter doctor`
+8. Verify the flutter: `flutter doctor`
   - [✓] Fluter ... (important)
   - [✓] Android toolchain ... (only when build android)
     - `adb` can be missing if we use physically device instead of emulator
   - [✓] Xcode ... (only when build ios)
   - [✓] Network resources (important)
+9. Re-run build: `./scripts/build-android.sh`
+10. Expected output at `./build`
+
+### Upgrade
+
+- To upgrade gradle: `./gradlew wrapper --gradle-version=<8.14>`
