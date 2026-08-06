@@ -10,8 +10,7 @@ _prepare
 _flutter build web \
   --wasm \
   --source-maps \
-  --optimization-level 4 \
-  --pwa-strategy offline-first
+  --optimization-level 4
 
 _exec cp -r "$_BUILD_WEB_PATH" \
   "$_TARGET_WEB_PATH/.."
