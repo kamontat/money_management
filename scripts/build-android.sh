@@ -9,7 +9,7 @@ _prepare
 
 _flutter build appbundle
 
-RELEASE_LIB="$_BUILD_ANDROID_PATH/intermediates/merged_native_libs/release/out/lib"
+RELEASE_LIB="$_BUILD_ANDROID_PATH/intermediates/merged_native_libs/release/mergeReleaseNativeLibs/out/lib"
 RELEASE_LIB_NAME="target.zip"
 
 _exec cp "$_BUILD_ANDROID_PATH/outputs/bundle/release/app-release.aab" \
